@@ -1,2 +1,2 @@
 Welcome to the botornot wiki!
-![Bots](https://www.google.nl/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwjY98PG-q_aAhXOLVAKHSBGC4MQjRx6BAgAEAU&url=https%3A%2F%2Fblog.drift.com%2Fall-about-chatbots%2F&psig=AOvVaw2kIY1B5T1djeftQNFPEr8E&ust=1523458295420138)
+![](https://go.drift.com/hubfs/chatbots-types-1.png)
